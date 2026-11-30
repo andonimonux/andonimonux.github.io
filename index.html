@@ -210,6 +210,25 @@ header.site-nav {z-index:50;position:sticky;top:0;background:var(--paper);border
   gap: clamp(24px,5vw,72px);
   align-items: start;
 }
+.solo-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 20px;
+  max-width: 1220px;
+  margin: 32px auto 0;
+}
+.solo-photos figure {
+  margin: 0;
+}
+.solo-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.solo-photos figcaption {
+  margin-top: 7px;
+  font-size: 12px;
+}
 .solo-booking .solo-label {
   font: 700 11px/1.5 Arial,sans-serif;
   letter-spacing: .14em;
@@ -335,6 +354,20 @@ header.site-nav {z-index:50;position:sticky;top:0;background:var(--paper);border
       <a href="https://www.youtube.com/watch?v=yV0IXo3Gl28&amp;t=8679s" target="_blank" rel="noopener noreferrer" data-i18n="solo.watch">Watch the official broadcast</a>
     </div>
   </div>
+  <div class="solo-photos" id="emta-2026-photos" role="group" aria-label="EMTA Grand Prix 2026">
+    <figure>
+      <img src="assets/emta-2026/Rene-06323.jpg" alt="Andoni Moñux-Ugalde acknowledges the applause, tuba in hand, with the Estonian National Symphony Orchestra behind him." data-i18n-alt="solo.photo.stage" width="1200" height="800" loading="lazy">
+      <figcaption>Rene Jakobson / EMTA</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/emta-2026/Rene-06312.jpg" alt="Close-up of Andoni playing Vaughan Williams’s Tuba Concerto." data-i18n-alt="solo.photo.playing" width="1200" height="800" loading="lazy">
+      <figcaption>Rene Jakobson / EMTA</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/emta-2026/Rene-06651.jpg" alt="Andoni holding his Grand Prix diploma and a bouquet at the awards ceremony." data-i18n-alt="solo.photo.award" width="1200" height="800" loading="lazy">
+      <figcaption>Rene Jakobson / EMTA</figcaption>
+    </figure>
+  </div>
 </section>
 <section id="work" class="section-wrap section-grid" aria-labelledby="work-title">
 <div class="left-col"><div class="section-tag">01 / THE WORK</div><h2 class="section-heading" id="work-title" data-i18n="work.head">What are you working toward?</h2><p class="faint-text" data-i18n="work.small">Choose an area to see what we could work on together. These are starting points, not a fixed syllabus.</p></div>
@@ -361,7 +394,11 @@ header.site-nav {z-index:50;position:sticky;top:0;background:var(--paper);border
 const translations={
 en:{
 "solo.description":"Andoni Moñux-Ugalde, principal tuba at Vanemuine and 2026 Grand Prix winner in Tallinn. Concert bookings, recitals, tuba lessons and audition coaching.",
-"solo.nav":"Soloist","solo.tag":"SOLOIST & BOOKING","solo.title":"The tuba as a solo voice.","solo.body":"On 27 November 2026 I received one of the two Grand Prix awards at the Estonian Wind and Percussion Players Competition in Tallinn, performing Ralph Vaughan Williams’s Tuba Concerto with the Estonian National Symphony Orchestra under Mikk Murdvee.","solo.offer":"Available for concerto appearances with symphony and wind orchestras, recitals, chamber music and masterclasses. Programmes, dates and fees by arrangement.","solo.video":"Vaughan Williams: Tuba Concerto in F minor","solo.credit":"ERSO · Mikk Murdvee · Tallinn, 27 November 2026","solo.play":"Load concerto video","solo.watch":"Watch the official broadcast","solo.booking":"Concert enquiries","solo.press":"Press & official results","solo.privacy":"Loading the optional player connects to YouTube.","solo.grand":"Estonian Wind & Percussion Players Competition","solo.coach":"International competition preparation","solo.coachbody":"Individual repertoire coaching, round planning, mock performances and recorded feedback.",
+"solo.nav":"Soloist","solo.tag":"SOLOIST & BOOKING","solo.title":"The tuba as a solo voice.","solo.body":"On 27 November 2026 I received one of the two Grand Prix awards at the Estonian Wind and Percussion Players Competition in Tallinn, performing Ralph Vaughan Williams’s Tuba Concerto with the Estonian National Symphony Orchestra under Mikk Murdvee.","solo.offer":"Available for concerto appearances with symphony and wind orchestras, recitals, chamber music and masterclasses. Programmes, dates and fees by arrangement.","solo.video":"Vaughan Williams: Tuba Concerto in F minor","solo.credit":"ERSO · Mikk Murdvee · Tallinn, 27 November 2026","solo.play":"Load concerto video","solo.watch":"Watch the official broadcast",
+"solo.photo.stage":"Andoni Moñux-Ugalde acknowledges the applause, tuba in hand, with the Estonian National Symphony Orchestra behind him.",
+"solo.photo.playing":"Close-up of Andoni playing Vaughan Williams’s Tuba Concerto.",
+"solo.photo.award":"Andoni holding his Grand Prix diploma and a bouquet at the awards ceremony.",
+"solo.booking":"Concert enquiries","solo.press":"Press & official results","solo.privacy":"Loading the optional player connects to YouTube.","solo.grand":"Estonian Wind & Percussion Players Competition","solo.coach":"International competition preparation","solo.coachbody":"Individual repertoire coaching, round planning, mock performances and recorded feedback.",
  'contact.phone':'Phone','nav.work':'The work','nav.lessons':'Lessons','nav.about':'About','nav.enquire':'Get in touch ↗',
  'hero.kicker':'Tuba performance · Individual coaching · Online worldwide','hero.statement':'A closer look at your playing. From the sound you make to the music you want to make.','hero.meta':'Principal Tuba, Estonian National Theatre ‘Vanemuine’ Symphony Orchestra. Personal lessons for committed musicians, from late-stage music-school students to professionals.','hero.cta':'Discuss a lesson','hero.more':'Explore the studio ↓','hero.photo':'Artist & educator',
  'proof.one.name':'Second Prize','proof.one.detail':'Jeju International Brass & Percussion Competition','proof.two.name':'First Prize','proof.two.detail':'International Tuba Euphonium Conference · Solo Tuba Artist','proof.three.name':'Principal Tuba','proof.three.detail':'Estonian National Theatre ‘Vanemuine’ Symphony Orchestra',
@@ -378,7 +415,11 @@ en:{
 },
 es:{
 "solo.description":"Andoni Moñux-Ugalde, tuba principal de Vanemuine y Grand Prix 2026 en Tallin. Contratación para conciertos y recitales, clases de tuba y preparación de audiciones.",
-"solo.nav":"Solista","solo.tag":"SOLISTA Y CONTRATACIÓN","solo.title":"La tuba como voz solista.","solo.body":"El 27 de noviembre de 2026 obtuve uno de los dos Grand Prix del Concurso de Viento y Percusión de Estonia, en Tallin, interpretando el Concierto para tuba de Ralph Vaughan Williams con la Orquesta Sinfónica Nacional de Estonia bajo la dirección de Mikk Murdvee.","solo.offer":"Disponible para conciertos con orquestas sinfónicas y bandas, recitales, música de cámara y clases magistrales. Programas, fechas y honorarios según acuerdo.","solo.video":"Vaughan Williams: Concierto para tuba en fa menor","solo.credit":"ERSO · Mikk Murdvee · Tallin, 27 de noviembre de 2026","solo.play":"Cargar vídeo del concierto","solo.watch":"Ver la emisión oficial","solo.booking":"Contratación artística","solo.press":"Prensa y resultados oficiales","solo.privacy":"Al cargar el reproductor se establece una conexión con YouTube.","solo.grand":"Concurso de Viento y Percusión de Estonia","solo.coach":"Preparación de concursos internacionales","solo.coachbody":"Trabajo individual de repertorio, planificación de rondas, simulacros y valoración de grabaciones.",
+"solo.nav":"Solista","solo.tag":"SOLISTA Y CONTRATACIÓN","solo.title":"La tuba como voz solista.","solo.body":"El 27 de noviembre de 2026 obtuve uno de los dos Grand Prix del Concurso de Viento y Percusión de Estonia, en Tallin, interpretando el Concierto para tuba de Ralph Vaughan Williams con la Orquesta Sinfónica Nacional de Estonia bajo la dirección de Mikk Murdvee.","solo.offer":"Disponible para conciertos con orquestas sinfónicas y bandas, recitales, música de cámara y clases magistrales. Programas, fechas y honorarios según acuerdo.","solo.video":"Vaughan Williams: Concierto para tuba en fa menor","solo.credit":"ERSO · Mikk Murdvee · Tallin, 27 de noviembre de 2026","solo.play":"Cargar vídeo del concierto","solo.watch":"Ver la emisión oficial",
+"solo.photo.stage":"Andoni Moñux-Ugalde saluda al público con la tuba en la mano y la Orquesta Sinfónica Nacional de Estonia detrás.",
+"solo.photo.playing":"Primer plano de Andoni interpretando el Concierto para tuba de Vaughan Williams.",
+"solo.photo.award":"Andoni con el diploma del Grand Prix y un ramo de flores en la entrega de premios.",
+"solo.booking":"Contratación artística","solo.press":"Prensa y resultados oficiales","solo.privacy":"Al cargar el reproductor se establece una conexión con YouTube.","solo.grand":"Concurso de Viento y Percusión de Estonia","solo.coach":"Preparación de concursos internacionales","solo.coachbody":"Trabajo individual de repertorio, planificación de rondas, simulacros y valoración de grabaciones.",
  'contact.phone':'Teléfono','nav.work':'El trabajo','nav.lessons':'Clases','nav.about':'Sobre mí','nav.enquire':'Contactar ↗',
  'hero.kicker':'Interpretación · Clases individuales · Online en todo el mundo','hero.statement':'Escuchar con atención cómo tocas. Desde el sonido que produces hasta la música que quieres hacer.','hero.meta':'Tuba principal de la Orquesta Sinfónica del Teatro Nacional de Estonia «Vanemuine». Clases personalizadas para músicos comprometidos, desde los últimos cursos de Grado Profesional hasta profesionales.','hero.cta':'Consultar una clase','hero.more':'Explorar las clases ↓','hero.photo':'Intérprete y profesor',
  'proof.one.name':'Segundo Premio','proof.one.detail':'Concurso Internacional de Metales y Percusión de Jeju','proof.two.name':'Primer Premio','proof.two.detail':'International Tuba Euphonium Conference · Solo Tuba Artist','proof.three.name':'Tuba principal','proof.three.detail':'Orquesta Sinfónica del Teatro Nacional de Estonia «Vanemuine»',
@@ -402,6 +443,9 @@ function updateMail(){const t=tr(),goal=t.goals.find(g=>g[0]===activeGoal),fmt=t
 function setLang(lang){currentLang=lang;document.documentElement.lang=lang;document.title=lang==='en'?'Andoni Moñux-Ugalde · Soloist & Tuba Studio':'Andoni Moñux-Ugalde · Solista y clases de tuba';document.querySelector('meta[name="description"]').content = tr()['solo.description'];
 const booking = document.querySelector('#soloist .solo-cta');
 booking.href = 'mailto:andonimonux@gmail.com?subject=' + encodeURIComponent(tr()['solo.booking']);
+for (const image of document.querySelectorAll('img[data-i18n-alt]')) {
+  image.alt = tr()[image.dataset.i18nAlt];
+}
 document.querySelectorAll('[data-i18n]').forEach(e=>{const key=e.getAttribute('data-i18n');if(tr()[key])e.textContent=tr()[key]});$('enquiry-message').placeholder=tr()['enquiry.placeholder'];$('lang-en').setAttribute('aria-pressed',String(lang==='en'));$('lang-es').setAttribute('aria-pressed',String(lang==='es'));const mEN=$('mobile-lang-en'),mES=$('mobile-lang-es');if(lang==='en'){mEN.setAttribute('aria-current','page');mES.removeAttribute('aria-current')}else{mEN.removeAttribute('aria-current');mES.setAttribute('aria-current','page')}renderFocus();renderFormat();renderChoices();}
 for(const b of document.querySelectorAll('[data-format]'))b.addEventListener('click',()=>{activeFormat=b.dataset.format;renderFormat();renderChoices()});
 function chooseLanguage(language) {
