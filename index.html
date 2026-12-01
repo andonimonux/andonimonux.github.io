@@ -354,7 +354,7 @@ header.site-nav {z-index:50;position:sticky;top:0;background:var(--paper);border
         <button type="button" class="solo-load" data-i18n="solo.play">Load concerto video</button>
       </div>
       <p class="solo-privacy" data-i18n="solo.privacy">Loading the optional player connects to YouTube.</p>
-      <a href="https://www.youtube.com/watch?v=yV0IXo3Gl28&amp;t=8679s" target="_blank" rel="noopener noreferrer" data-i18n="solo.watch">Watch the official broadcast</a>
+      <a href="https://www.youtube.com/watch?v=WxAWGzVKcRo" target="_blank" rel="noopener noreferrer" data-i18n="solo.watch">Watch the official broadcast</a>
     </div>
   </div>
   <div class="solo-photos" id="emta-2026-photos" role="group" aria-label="EMTA Grand Prix 2026">
@@ -487,7 +487,7 @@ if (photoCredit) {
 document.querySelectorAll('.solo-load').forEach(function (button) {
   button.addEventListener('click', function () {
     const player = document.createElement('iframe');
-    player.src = 'https://www.youtube-nocookie.com/embed/yV0IXo3Gl28?start=8679&end=9534&autoplay=1';
+    player.src = 'https://www.youtube-nocookie.com/embed/WxAWGzVKcRo?autoplay=1';
     player.title = button.closest('.solo-media').querySelector('h3').textContent;
     player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     player.allowFullscreen = true;
